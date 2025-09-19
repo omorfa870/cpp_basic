@@ -1,0 +1,29 @@
+# ---- Ignore compiled binaries ----
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# ---- Object & intermediate files ----
+*.o
+*.obj
+*.class
+*.pyc
+*.pyo
+
+# ---- Build directories ----
+build/
+bin/
+Debug/
+Release/
+
+# ---- VS Code settings (optional) ----
+.vscode/
+*.code-workspace
+
+# ---- Logs & misc ----
+*.log
+*.tmp
+*.swp
